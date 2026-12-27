@@ -1,1 +1,198 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JeepTube</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <button class="menu-btn">☰</button>
+
+    <a href="#" class="logo">
+      <span class="logo-icon">▶</span>
+      Jeep<span>Tube</span>
+    </a>
+
+    <form class="search-bar" onsubmit="return false">
+      <input type="search" placeholder="Search videos...">
+      <button type="submit">⌕</button>
+    </form>
+
+    <div class="header-actions">
+      <button class="theme-btn" onclick="document.body.classList.toggle('light')">☼</button>
+      <button class="upload-btn">＋ Upload</button>
+      <button class="profile-btn">Sign in</button>
+    </div>
+  </header>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <nav>
+      <a href="#" class="active">⌂ Home</a>
+      <a href="#">▣ Popular</a>
+      <a href="#">◷ Latest</a>
+
+      <hr>
+
+      <h4>YOUR SPACE</h4>
+      <a href="#">▤ My videos</a>
+      <a href="#">♡ Liked videos</a>
+
+      <hr>
+
+      <p class="sidebar-description">
+        A little corner of the internet for videos.
+        Find something interesting and enjoy.
+      </p>
+    </nav>
+
+    <div class="sidebar-footer">
+      JeepTube © 2026
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main">
+
+    <!-- Welcome Banner -->
+    <section class="welcome">
+      <div>
+        <p class="eyebrow">YOUR VIDEO COMMUNITY</p>
+        <h1>Find your next<br>
+          <span>favorite video.</span>
+        </h1>
+        <p class="welcome-text">
+          Fresh finds, creative people, and videos worth sharing.
+        </p>
+      </div>
+
+      <div class="welcome-circle">
+        <span>▶</span>
+      </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="video-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE GOOD STUFF</p>
+          <h2>Explore videos</h2>
+        </div>
+        <span class="video-count">6 videos</span>
+      </div>
+
+      <div class="video-grid">
+
+        <!-- Video 1 -->
+        <article class="video-card">
+          <div class="thumbnail">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=800" alt="Mountains">
+            <span class="duration">08:42</span>
+          </div>
+          <div class="video-info">
+            <div class="avatar">O</div>
+            <div>
+              <h3>A peaceful morning in the mountains</h3>
+              <p>Open Road Studio</p>
+              <p>18K views · 2 days ago</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Video 2 -->
+        <article class="video-card">
+          <div class="thumbnail">
+            <img src="https://images.unsplash.com/photo-1455390582262-044c?auto=format&w=800" alt="Creative workspace">
+            <span class="duration">12:16</span>
+          </div>
+          <div class="video-info">
+            <div class="avatar">M</div>
+            <div>
+              <h3>The art of making something from scratch</h3>
+              <p>Makers Corner</p>
+              <p>9.2K views · 1 week ago</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Video 3 -->
+        <article class="video-card">
+          <div class="thumbnail">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800" alt="Computer workspace">
+            <span class="duration">06:28</span>
+          </div>
+          <div class="video-info">
+            <div class="avatar">D</div>
+            <div>
+              <h3>Cozy desk setup ideas for a fresh start</h3>
+              <p>Daily Spaces</p>
+              <p>32K views · 3 days ago</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Video 4 -->
+        <article class="video-card">
+          <div class="thumbnail">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800" alt="Ocean">
+            <span class="duration">21:04</span>
+          </div>
+          <div class="video-info">
+            <div class="avatar">Q</div>
+            <div>
+              <h3>Ocean sounds and a slower afternoon</h3>
+              <p>Quiet Planet</p>
+              <p>104K views · 2 weeks ago</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Video 5 -->
+        <article class="video-card">
+          <div class="thumbnail">
+            <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=800" alt="Night sky">
+            <span class="duration">10:51</span>
+          </div>
+          <div class="video-info">
+            <div class="avatar">F</div>
+            <div>
+              <h3>Color, light, and street photography</h3>
+              <p>Frame by Frame</p>
+              <p>7.8K views · 5 days ago</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Video 6 -->
+        <article class="video-card">
+          <div class="thumbnail">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800" alt="Digital creativity">
+            <span class="duration">14:09</span>
+          </div>
+          <div class="video-info">
+            <div class="avatar">M</div>
+            <div>
+              <h3>A beginner's guide to digital creativity</h3>
+              <p>Make More</p>
+              <p>56K views · 1 month ago</p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <footer>
+      JeepTube is an independent video website.
+    </footer>
+
+  </main>
+
+</body>
+</html>
+
